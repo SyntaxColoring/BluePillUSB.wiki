@@ -1,3 +1,7 @@
+# To do
+
+* Add ABI resources to the readme
+
 # Terminology
 * Pipe (including "control pipe") vs. endpoint?
   * Interface vs. function vs. device vs. configuration vs. class...
