@@ -107,6 +107,9 @@ This project is written in standard C11, with the following exceptions:
 
 # How to implement a USB mass storage device from scratch (kinda)
 
+- Prerequisites
+    - Working knowledge of how networking works.  Sockets, connections, packets.
+
 - Purpose
 	- Embedded development is fun!
 	- Exercise in grokking a standard.
