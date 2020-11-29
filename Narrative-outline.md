@@ -46,6 +46,7 @@
 	- Identify as a mass storage device and error out on all SCSI commands?
 
 - Reading the spec
-    - The USB spec is massive, so this seems daunting.  But in fact, it's not too bad once you know which parts are relevant to you.
+    - It's not your fault if it doesn't make sense.
+    - Don't attempt to read the spec cover-to-cover.  The USB spec is massive, so this seems daunting.  But in fact, it's not too bad once you know which parts are relevant to you.  This project intentionally focuses on one slice.
     - The USB spec is—like many specs, I'm sure—not a document that I consider well-written. A well-written document should be thoughtful in the order in which it presents concepts. It's possible to do this without compromising its brevity or its utility as a hard reference. Instead, in USB, the concepts' first references are often vague and tautological, and you have to bounce around the document to build a model
     - Develop an intuition for when to switch between depth-first and breadth-first, and when to shortcut around the whole thing by Googling and getting knowledge from Stack Overflow answers.  I'm generally mistrustful of authoritative-looking SO answers that don't actually convey any authority, so I thought this was cheating for a while, but it's not.  Just insist that they cite sources, and check those sources.
