@@ -1,7 +1,3 @@
-# To do
-
-* Add ABI resources to the readme
-
 # USB implementation notes
 
 Map out the state machine based on packets received and sent. When I receive X, I need to do Y.
