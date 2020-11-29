@@ -1,6 +1,8 @@
 ## Host
 
-Basically the big computer that you're plugging your USB thing into.  In more complex situations, the USB thing itself can *conditionally* act as the host.  This is called USB On-The-Go.
+Basically the big computer that you plug your USB thing into.
+
+In more complex situations, the USB thing itself can *conditionally* act as the host.  This is called USB On-The-Go.
 	
 The IN and OUT directions are defined relative to the host.  For example, a device's USB IN traffic is actually going towards the host.
 
