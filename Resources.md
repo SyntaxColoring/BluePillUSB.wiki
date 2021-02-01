@@ -1,0 +1,1 @@
+* [USB 2.0 specification](https://www.usb.org/document-library/usb-20-specification), including the errata and a bunch of extensions as separate documents.
